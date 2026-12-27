@@ -25,7 +25,7 @@ A Python-based system monitoring tool that collects and reports system health in
 Clone the repository:
 
 ```bash
-git clone [YOUR_REPOSITORY_URL]https://github.com/thesamihub/system-health-monitor.git)
+git clone https://github.com/thesamihub/system-health-monitor.git
 ```
 
 Navigate to the project folder:
